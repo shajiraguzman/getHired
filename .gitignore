@@ -41,3 +41,15 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Java / Spring Boot
+*.class
+*.jar
+*.war
+*.iml
+/out/
+target/
+build/
+.gradle/
+*.log
+*.h2.db

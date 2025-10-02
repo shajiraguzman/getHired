@@ -1,0 +1,43 @@
+<div class="flex items-center justify-center min-h-screen bg-blue-100">
+  <div class="card w-96 bg-white shadow-xl p-6">
+    <h2 class="text-2xl font-bold text-center mb-6">Login</h2>
+
+    <form (ngSubmit)="onSubmit()" class="flex flex-col gap-4">
+      <!-- Email -->
+      <div>
+        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+        <input
+          [(ngModel)]="email"
+          name="email"
+          type="email"
+          id="email"
+          required
+          class="input input-bordered w-full mt-1"
+          placeholder="you@example.com"
+        />
+      </div>
+
+      <!-- Password -->
+      <div>
+        <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+        <input
+          [(ngModel)]="password"
+          name="password"
+          type="password"
+          id="password"
+          required
+          class="input input-bordered w-full mt-1"
+          placeholder="••••••••"
+        />
+      </div>
+
+      <!-- Submit button -->
+      <button type="submit" class="btn bg-blue-100 w-full">Login</button>
+    </form>
+
+    <p class="text-sm text-center mt-4">
+      Don’t have an account?
+      <a routerLink="/register" class="text-blue-600 hover:underline">Register</a>
+    </p>
+  </div>
+</div>
